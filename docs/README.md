@@ -9,6 +9,7 @@ Start here when you are new to the platform:
 | [`case-study.md`](case-study.md) | Problem, design, RAG evidence, and limitations |
 | [`benchmark-method.md`](benchmark-method.md) | Pass rate, latency, sources, judge, current/legacy |
 | [`runbook.md`](runbook.md) | Private access, deploy, schedule, restore, retention |
+| [`reproduce-experiments.md`](reproduce-experiments.md) | Re-run an experiment from a GitHub work item, export evidence, rebuild the runner |
 | [`security-threat-model.md`](security-threat-model.md) | Assets, controls, and residual risk |
 | [`adr/`](adr/) | Architecture decision records |
 | [`integration.md`](integration.md) | The adapter/suite contract and the `eval/v1` protocol |

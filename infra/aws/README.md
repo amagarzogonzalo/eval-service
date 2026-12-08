@@ -1,5 +1,16 @@
 # AWS runner (Terraform + cloud-init)
 
+> **Status: torn down (2026-12-08).** The stack described here was destroyed to
+> stop all recurring charges; both S3 buckets were deleted. The run evidence and
+> the CV videos are archived in the private
+> [`eval-service-archive`](https://github.com/amagarzogonzalo/eval-service-archive)
+> repo under release `teardown-2026-12-08`. Re-apply from this directory to
+> rebuild it, and see [`docs/reproduce-experiments.md`](../../docs/reproduce-experiments.md)
+> for the work-item workflow. Destroy the stack again when you are done: a
+> stopped instance still bills for its Elastic IPv4 and boot volume.
+>
+> The historical text below is kept as the build/run reference.
+
 Current production host: **EC2 `t4g.large`** (2 vCPU / 8 GiB, ARM64,
 Ubuntu 24.04) with a stable Elastic IPv4. The instance is
 private-by-default in practice: SSH is allowed only from `admin_cidr`;
