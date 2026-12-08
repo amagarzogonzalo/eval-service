@@ -1,8 +1,11 @@
 name: terraform-drift
 
 on:
-  schedule:
-    - cron: "17 5 * * *"
+  # The AWS runner stack was torn down on 2026-12-08 (state bucket deleted).
+  # The daily drift run is disabled until the stack is rebuilt; re-enable the
+  # schedule below after re-applying infra/aws/bootstrap and infra/aws.
+  # schedule:
+  #   - cron: "17 5 * * *"
   workflow_dispatch:
 
 permissions:

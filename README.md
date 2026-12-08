@@ -301,6 +301,7 @@ Start at `docs/README.md`. The current contracts are:
 - `docs/03-protocol-v1.md` / `docs/04-domain-model.md` — wire and result contracts
 - `docs/proxy.md` / `docs/llm-events.md` — live observation and usage truth
 - `docs/sandbox.md` / `docs/watch.md` / `docs/pr-gate.md` — isolated execution, watch, PR gate
+- `docs/reproduce-experiments.md` — re-run an experiment from a GitHub work item and export evidence
 - `docs/10-cicd-aws.md` — OIDC plan/drift lane and AWS controls
 - `docs/quality.md` — Rust quality gates, CI matrix and known gaps
 - `docs/judge-calibration.md` — advisory calibration (no human labels yet)

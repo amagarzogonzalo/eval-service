@@ -1,12 +1,15 @@
 name: terraform-plan
 
 on:
+  # The AWS runner stack was torn down on 2026-12-08 (state bucket deleted), so
+  # push-triggered plans would fail until it is rebuilt. Restore the push
+  # trigger below after re-applying infra/aws/bootstrap and infra/aws.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "infra/aws/**"
-      - ".github/workflows/terraform-plan.yml"
+  # push:
+  #   branches: [main]
+  #   paths:
+  #     - "infra/aws/**"
+  #     - ".github/workflows/terraform-plan.yml"
 
 permissions:
   contents: read
